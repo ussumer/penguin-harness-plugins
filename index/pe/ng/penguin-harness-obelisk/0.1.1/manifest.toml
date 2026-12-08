@@ -1,0 +1,15 @@
+name = "penguin-harness-obelisk"
+version = "0.1.1"
+description = "Query raw agent history with SQLite, FTS5 and JavaScript."
+authors = [ "ussumer" ]
+license = "MIT"
+repository = "https://github.com/ussumer/obelisk-plugin"
+homepage = "https://github.com/ussumer/obelisk-plugin"
+categories = [ "software-development" ]
+owners = [ "ussumer" ]
+integrity = "sha512-iN6+gvKxVkywWE0Hyu9sEv5T1xwztgjPgvG+Zna1xw6TZpOY7EV1fbCiQmXyl0DkKTflYMoiSvjccXdYqvSh0A=="
+
+[[channels]]
+kind = "github"
+url = "https://github.com/ussumer/obelisk-plugin/releases/download/v0.1.1/penguin-harness-obelisk-0.1.1.tgz"
+
